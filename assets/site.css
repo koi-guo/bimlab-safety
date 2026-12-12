@@ -258,3 +258,52 @@ button.person:hover{background:#fff;box-shadow:var(--shadow)}
 .acc-fig figure img{width:100%;display:block;max-height:460px;object-fit:contain;background:#f5f7fa}
 .acc-fig figcaption{padding:10px 14px;font-size:14px}
 @media (max-width:760px){.acc-row{grid-template-columns:40px 1fr;gap:12px;padding:14px}.acc-count{display:none}.acc-badge{width:40px;height:40px;font-size:18px}.acc-figs{grid-template-columns:1fr}}
+
+/* ===== motion ===== */
+.scroll-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),#c9a227);transform:scaleX(0);transform-origin:0 50%;z-index:200;pointer-events:none}
+header.site{transition:box-shadow .25s}
+header.site.scrolled{box-shadow:0 6px 24px rgba(0,51,102,.08)}
+.motion .hero video{transform-origin:70% 50%;will-change:transform}
+.motion .hero .wrap{will-change:transform,opacity}
+.motion .hero .eyebrow,.motion .hero p.lead,.motion .hero .ctas{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.motion .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.motion .hero h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.75,.15,1);transition-delay:calc(.25s + var(--i) * .14s)}
+.motion .hero .eyebrow{position:relative;padding-left:0;transition-delay:.1s}
+.motion .hero .eyebrow::before{content:"";display:inline-block;vertical-align:middle;width:0;height:2px;background:var(--gold);margin-right:0;transition:width .7s ease .2s,margin .7s ease .2s}
+.motion .hero p.lead{transition-delay:.75s}
+.motion .hero .ctas{transition-delay:.95s}
+.motion .hero.play .eyebrow,.motion .hero.play p.lead,.motion .hero.play .ctas{opacity:1;transform:none}
+.motion .hero.play h1 .ln>span{transform:none}
+.motion .hero.play .eyebrow::before{width:28px;margin-right:10px}
+.motion .hero video{animation:heroZoom 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes heroZoom{from{filter:saturate(.6) brightness(1.08);scale:1.08}to{filter:none;scale:1}}
+.scroll-cue{position:absolute;left:50%;bottom:22px;z-index:3;width:26px;height:42px;margin-left:-13px;border:2px solid var(--blue);border-radius:14px;opacity:0;transition:opacity .8s 1.6s}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:cue 1.6s ease-in-out infinite}
+.hero.play .scroll-cue{opacity:.75}
+@keyframes cue{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{opacity:0}}
+
+.motion .rv{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.motion .rv.rv-zoom{transform:translateY(20px) scale(.96)}
+.motion .rv.rv-left{transform:translateX(-26px)}
+.motion .rv.in{opacity:1;transform:none}
+.motion .sec-head .kicker{display:inline-flex;align-items:center}
+.motion .sec-head .kicker::before{content:"";width:22px;height:2px;background:var(--gold);margin-right:10px;transform-origin:0 50%;transition:transform .7s ease .25s}
+.motion .sec-head.rv .kicker::before{transform:scaleX(0)}
+.motion .sec-head.rv.in .kicker::before{transform:scaleX(1)}
+
+/* hover interactions */
+.card{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
+a.card:hover,.card.dir:hover,.card.module:hover,.projects>.card:hover,.news>.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,51,102,.14)}
+.card .thumb{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb{transform:scale(1.05)}
+.card.dir,.card.module{position:relative}
+.card.dir::after,.card.module::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s ease}
+.card.dir:hover::after,.card.module:hover::after{transform:scaleX(1)}
+.btn{transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,51,102,.18)}
+button.person .avatar,button.alum .avatar{transition:transform .3s,box-shadow .3s}
+button.person:hover .avatar{transform:scale(1.06);box-shadow:0 0 0 4px rgba(153,102,0,.25)}
+.media-list a{transition:background .2s,padding-left .25s}
+.media-list a:hover{padding-left:10px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:760px){.scroll-cue{display:none}}
