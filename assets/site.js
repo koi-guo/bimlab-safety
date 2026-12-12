@@ -75,13 +75,14 @@
     lb.classList.add('on');
   });
 
-  // accordion: expand / collapse all
-  var all = document.querySelector('.acc-all');
-  if (all) all.addEventListener('click', function () {
-    var items = document.querySelectorAll('.acc-item'), open = !Array.prototype.every.call(items, function (d) { return d.open; });
-    items.forEach(function (d) { d.open = open; });
-    all.querySelectorAll('.zh,.tc,.en').forEach(function (s) {
-      s.textContent = open ? ({zh:'全部收起',tc:'全部收起',en:'Collapse all'})[s.className] : ({zh:'全部展开',tc:'全部展開',en:'Expand all'})[s.className];
+  // figure keywords: click a chip to show / hide its figure
+  document.querySelectorAll('.acc-chip').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var item = c.closest('.acc-item'), on = c.classList.toggle('on');
+      var f = item.querySelector('.acc-fig[data-k="' + c.dataset.k + '"]');
+      f.hidden = !on;
+      if (on) item.querySelector('.acc-figs').appendChild(f);
+      item.querySelector('.acc-body').hidden = !item.querySelector('.acc-chip.on');
     });
   });
 
