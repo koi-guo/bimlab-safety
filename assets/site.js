@@ -4,7 +4,7 @@
   function setLang(l) {
     body.classList.remove('lang-zh', 'lang-en');
     body.classList.add('lang-' + l);
-    document.documentElement.lang = l === 'zh' ? 'zh-Hans' : 'en';
+    document.documentElement.lang = l === 'zh' ? 'zh-Hans' : (l === 'tc' ? 'zh-Hant-HK' : 'en');
     document.querySelectorAll('.lang button').forEach(function (b) {
       b.classList.toggle('on', b.dataset.l === l);
     });
@@ -75,6 +75,16 @@
     lb.classList.add('on');
   });
 
+  // accordion: expand / collapse all
+  var all = document.querySelector('.acc-all');
+  if (all) all.addEventListener('click', function () {
+    var items = document.querySelectorAll('.acc-item'), open = !Array.prototype.every.call(items, function (d) { return d.open; });
+    items.forEach(function (d) { d.open = open; });
+    all.querySelectorAll('.zh,.tc,.en').forEach(function (s) {
+      s.textContent = open ? ({zh:'全部收起',tc:'全部收起',en:'Collapse all'})[s.className] : ({zh:'全部展开',tc:'全部展開',en:'Expand all'})[s.className];
+    });
+  });
+
   // people modal
   var pm = document.getElementById('pm');
   if (pm && window.PEOPLE) {
@@ -82,11 +92,11 @@
     pm.addEventListener('click', function (e) { if (e.target === pm || e.target.classList.contains('pm-x')) close(); });
     document.querySelectorAll('[data-pid]').forEach(function (b) {
       b.addEventListener('click', function () {
-        var p = window.PEOPLE[b.dataset.pid], en = body.classList.contains('lang-en');
+        var p = window.PEOPLE[b.dataset.pid], en = body.classList.contains('lang-en'), tc = body.classList.contains('lang-tc');
         pm.querySelector('img').src = p.img;
-        pm.querySelector('h3').textContent = en ? p.en : (p.zh === p.en ? p.en : p.zh + '  ' + p.en);
-        pm.querySelector('.pm-role').textContent = en ? p.re : p.rz;
-        pm.querySelector('.pm-bio').textContent = (en ? p.be : (p.bz || p.be)) || '';
+        var zn = tc ? p.zt : p.zh; pm.querySelector('h3').textContent = en ? p.en : (p.zh === p.en ? p.en : zn + '  ' + p.en);
+        pm.querySelector('.pm-role').textContent = en ? p.re : (tc ? p.rt : p.rz);
+        pm.querySelector('.pm-bio').textContent = (en ? p.be : ((tc ? p.bt : p.bz) || p.be)) || '';
         pm.querySelector('.pm-links').innerHTML = p.links.map(function (l) {
           return '<a href="' + l[1] + '" target="_blank" rel="noopener">' + l[0] + ' ↗</a>';
         }).join('');
