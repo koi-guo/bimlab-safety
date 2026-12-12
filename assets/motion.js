@@ -63,7 +63,7 @@
     if (header) header.classList.toggle('scrolled', y > 10);
     toTop.classList.toggle('show', y > window.innerHeight);
     if (!secs.length) return;
-    var line = y + window.innerHeight * 0.35, cur = -1;
+    var line = y + window.innerHeight * 0.45, cur = -1;
     secs.forEach(function (s, i) { if (document.getElementById(s[0]).offsetTop <= line) cur = i; });
     if (y + window.innerHeight >= document.documentElement.scrollHeight - 4) cur = secs.length - 1;
     rail.classList.toggle('show', cur >= 0);
@@ -80,7 +80,33 @@
 
   /* ---------- hero: panel unfolds from the left ---------- */
   var hero = document.querySelector('.hero');
-  if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('play'); }); });
+  if (hero) {
+    var eb = hero.querySelector('.eyebrow');
+    if (eb) eb.innerHTML = '<span>' + eb.innerHTML + '</span>';
+    var h1 = hero.querySelector('h1'), maxN = 0;
+    if (h1) {
+      Array.prototype.forEach.call(h1.children, function (span) {
+        var n = 0, isZh = !span.classList.contains('en');
+        span.innerHTML = span.innerHTML.split(/<br\s*\/?>/i).map(function (line) {
+          var tmp = document.createElement('div'); tmp.innerHTML = line;
+          var text = tmp.textContent;
+          var parts = isZh ? Array.from(text) : text.split(/(\s+)/).filter(Boolean);
+          return parts.map(function (p) {
+            if (/^\s+$/.test(p)) return p;
+            return '<span class="ch" style="--c:' + (n++) + '">' + p.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</span>';
+          }).join('');
+        }).join('<br>');
+        if (span.offsetParent !== null || getComputedStyle(span).display !== 'none') maxN = Math.max(maxN, n);
+      });
+      h1.classList.add('split');
+    }
+    var t1 = 0.75 + maxN * 0.055 + 0.45;
+    hero.style.setProperty('--t1', t1.toFixed(2) + 's');
+    setTimeout(function () {
+      requestAnimationFrame(function () { hero.classList.add('play'); });
+    }, 120);
+    setTimeout(function () { hero.classList.add('done'); }, (t1 + 1.4) * 1000);
+  }
 
   /* ---------- scroll reveal with sibling stagger ---------- */
   var sel = ['.sec-head', '.flag-intro > *', '.modules > *', '.kpis > *', '.pilot', '.robot-strip', '.dirs > *', '.acc-item',
