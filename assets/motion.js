@@ -64,7 +64,8 @@
     toTop.classList.toggle('show', y > window.innerHeight);
     if (!secs.length) return;
     var line = y + window.innerHeight * 0.45, cur = -1;
-    secs.forEach(function (s, i) { if (document.getElementById(s[0]).offsetTop <= line) cur = i; });
+    if (!tops) tops = secs.map(function (s) { return document.getElementById(s[0]).getBoundingClientRect().top + window.scrollY; });
+    tops.forEach(function (t, i) { if (t <= line) cur = i; });
     if (y + window.innerHeight >= document.documentElement.scrollHeight - 4) cur = secs.length - 1;
     rail.classList.toggle('show', cur >= 0);
     railLinks.forEach(function (a, i) { a.classList.toggle('active', i === cur); });
@@ -73,7 +74,10 @@
     navLinks.forEach(function (a) { a.classList.toggle('active', !!id && a.getAttribute('href').split('#')[1] === id); });
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
-  window.addEventListener('resize', onScroll);
+  var tops = null;
+  function reset() { tops = null; onScroll(); }
+  window.addEventListener('resize', reset); window.addEventListener('load', reset);
+  document.addEventListener('click', function (e) { if (e.target.closest('.more-btn, .acc-chip')) setTimeout(reset, 50); });
   onScroll();
 
   if (!motion) return;
@@ -102,10 +106,15 @@
     }
     var t1 = 0.75 + maxN * 0.055 + 0.45;
     hero.style.setProperty('--t1', t1.toFixed(2) + 's');
-    setTimeout(function () {
-      requestAnimationFrame(function () { hero.classList.add('play'); });
-    }, 120);
-    setTimeout(function () { hero.classList.add('done'); }, (t1 + 1.4) * 1000);
+    var started = false;
+    function start() {
+      if (started) return; started = true;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('play'); }); });
+      setTimeout(function () { hero.classList.add('done'); }, (t1 + 1.4) * 1000);
+    }
+    // wait for web fonts so the text does not reflow mid-animation (max 700 ms)
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+    setTimeout(start, 700);
   }
 
   /* ---------- scroll reveal with sibling stagger ---------- */
