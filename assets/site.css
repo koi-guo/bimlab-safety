@@ -358,3 +358,7 @@ button.person:hover .avatar{transform:scale(1.06);box-shadow:0 0 0 4px rgba(153,
 .media-list a:hover{padding-left:10px}
 @media (max-width:760px){.more-detail{bottom:12px}.to-top{right:14px;bottom:14px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* align team cards to the top so avatars sit on one line */
+.people,.alumni{align-items:start}
+button.person,button.alum{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;align-self:stretch;text-align:center}
+button.person .avatar,button.alum .avatar{flex:none}
