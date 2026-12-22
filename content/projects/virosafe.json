@@ -1,0 +1,11 @@
+{
+  "title_zh": "ViRoSafe",
+  "title_en": "ViRoSafe",
+  "period": "2026",
+  "text_zh": "机器狗 + 检索增强 + 视觉语言大模型的工地安全巡检系统。",
+  "text_en": "Robot dog + RAG + VLM site safety inspection system.",
+  "image": "assets/img/robot_site_cables.png",
+  "note_zh": "",
+  "note_en": "",
+  "order": 10
+}

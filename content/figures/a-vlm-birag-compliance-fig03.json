@@ -1,0 +1,8 @@
+{
+  "title_zh": "双阶段检索增强的安全合规检查框架",
+  "title_en": "Bi-stage RAG framework for safety compliance",
+  "direction": "A",
+  "image": "assets/fig/VLM-BiRAG-Compliance_Fig_Fig03_Overall-framework.jpg",
+  "doi": "10.1016/j.autcon.2025.106490",
+  "order": 10
+}

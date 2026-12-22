@@ -1,0 +1,11 @@
+{
+  "title_zh": "钢管脚手架合规检查",
+  "title_en": "Steel scaffold compliance checking",
+  "period": "2026",
+  "text_zh": "从设计图纸与点云中提取脚手架几何，自动检查是否符合设计，预防脚手架事故。",
+  "text_en": "Extracts scaffold geometry from drawings and point clouds and checks it against the design to prevent collapses.",
+  "image": "assets/projects/scaffold_site.jpg",
+  "note_zh": "ISARC 2026",
+  "note_en": "ISARC 2026",
+  "order": 50
+}

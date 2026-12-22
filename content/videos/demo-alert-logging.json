@@ -1,0 +1,9 @@
+{
+  "title_zh": "告警记录与回查",
+  "title_en": "Alert log and review",
+  "text_zh": "告警自动截图入库，可按时间和地点查找。",
+  "text_en": "Alerts are saved with a snapshot and can be searched by time and place.",
+  "video": "assets/video/demo_alert_logging.mp4",
+  "poster": "assets/poster/demo_alert_logging.jpg",
+  "order": 10
+}

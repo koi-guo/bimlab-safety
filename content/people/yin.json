@@ -1,0 +1,36 @@
+{
+  "name_en": "Dr Chao YIN",
+  "name_zh": "尹超",
+  "group": "current",
+  "level": "ra",
+  "role_zh": "研究员",
+  "role_en": "Research Associate",
+  "join_year": 2018,
+  "leave_year": null,
+  "photo": "assets/team/yin_chao.jpg",
+  "topic": "3D point clouds, semantic segmentation, Scan-to-BIM",
+  "bio_zh": "尹超博士现为香港科技大学BIM Lab研究助理教授级研究人员（Research Associate），2022年获港科大博士学位，2022–2026年曾任广州地理研究所副研究员。研究方向包括三维点云感知、稀疏标注变化检测、长尾学习，以及面向Scan-to-BIM、施工监测与动态数字孪生的智能体三维工作流，构建了Industrial3D基准数据集。",
+  "bio_en": "Dr. Chao Yin is a Research Associate in the BIM Lab at HKUST (Ph.D., 2022) and previously served as an Associate Researcher at the Guangzhou Institute of Geography (2022–2026). His research advances 3D point-cloud perception, sparse-label change detection, long-tailed learning, and agentic 3D workflows for scan-to-BIM, construction monitoring, and living digital twins, including the Industrial3D benchmark.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:chao.yin@connect.ust.hk"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=MD3X7kwAAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-8656-1874"
+    },
+    {
+      "label": "Homepage",
+      "url": "https://pointcloudyc.github.io/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/PointCloudYC"
+    }
+  ]
+}

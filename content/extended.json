@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "title_zh": "多机器人自主行动规划",
+      "title_en": "Autonomous multi-robot action planning",
+      "text_zh": "专利算法支持跨楼层路径规划与自更新地图。",
+      "text_en": "Patented planning with cross-floor routes and self-updating maps.",
+      "video": "assets/video/ext_robot_action_planning.mp4",
+      "image": ""
+    },
+    {
+      "title_zh": "多功能机器人自协调",
+      "title_en": "Multi-robot self-coordination",
+      "text_zh": "清洁、保安、急救等机器人协同完成任务。",
+      "text_en": "Cleaning, security and first-aid robots coordinate on tasks.",
+      "video": "assets/video/ext_multi_robot.mp4",
+      "image": ""
+    },
+    {
+      "title_zh": "消防设备缺失识别",
+      "title_en": "Missing fire-equipment detection",
+      "text_zh": "巡逻画面中自动发现消防栓缺失等问题。",
+      "text_en": "Spots missing fire hydrants and other issues on patrol.",
+      "video": "",
+      "image": "assets/img/ext_fire_equipment.jpg"
+    },
+    {
+      "title_zh": "建筑智能营运中心",
+      "title_en": "Intelligent building operation centre",
+      "text_zh": "数字孪生 + 物联网 + 机器人群的下一代营运中心。",
+      "text_en": "Digital twin + IoT + robot swarms for next-generation operations.",
+      "video": "",
+      "image": "assets/img/ext_robot_platform.png"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name_en": "Dr Boyu WANG",
+  "name_zh": "王博宇",
+  "group": "alumni",
+  "level": "phd",
+  "role_zh": "博士校友 · 现为纽约大学阿布扎比分校博士后",
+  "role_en": "PhD alumnus · now Postdoctoral Associate, NYU Abu Dhabi",
+  "join_year": null,
+  "leave_year": 2022,
+  "photo": "",
+  "topic": "Spatial AI, Scan-to-BIM, digital twins, construction robotics",
+  "bio_zh": "王博宇博士于华南理工大学本科毕业，于香港科技大学取得博士学位，研究空间智能、Scan-to-BIM、数字孪生与施工机器人，曾任启德新急症医院项目 BIM 工程师，现为纽约大学阿布扎比分校博士后研究员。",
+  "bio_en": "Dr Boyu Wang holds a BA from South China University of Technology and a PhD from HKUST. His work spans spatial AI, Scan-to-BIM, digital twins and construction robotics, and he previously worked as a BIM engineer on the Kai Tak New Acute Hospital project. He is now a Postdoctoral Associate at New York University Abu Dhabi.",
+  "links": [
+    {
+      "label": "NYUAD profile",
+      "url": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/smart-construction-research-group/researchers/boyu-wang.html"
+    }
+  ]
+}

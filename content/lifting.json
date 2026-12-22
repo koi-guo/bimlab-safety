@@ -1,0 +1,26 @@
+{
+  "title_zh": "吊装 “3-3-3” 自动监测",
+  "title_en": "Automated “3-3-3” lifting checks",
+  "text_zh": "吊运开始时须满足 3-3-3 要求：吊物先离地约 300 mm，悬停至少 3 秒以确认平衡，工人与吊物保持至少 3 米距离。系统用四步流程自动判断：",
+  "text_en": "Every lift must meet the 3-3-3 rule: raise the load about 300 mm, hold it for at least 3 seconds to check balance, and keep workers at least 3 m away. The system checks this in four steps:",
+  "steps": [
+    {
+      "zh": "**识别**吊物：150+ 段视频逐帧标注训练专用模型，再由大模型二次筛查",
+      "en": "**Identify** the load: a dedicated model trained on 150+ frame-annotated videos, with a large model as a second check"
+    },
+    {
+      "zh": "**判断**是否离地：40 亿参数视觉语言模型辅助语义判断",
+      "en": "**Judge** lift-off: a 4-billion-parameter VLM assists with semantic understanding"
+    },
+    {
+      "zh": "**确认**悬停 3 秒：连续帧滑动窗口比对，稳定后才确认",
+      "en": "**Confirm** a 3-second hover with a sliding window over consecutive frames"
+    },
+    {
+      "zh": "**测量**安全距离：人员与吊物双检测 + 深度估计",
+      "en": "**Measure** the safe distance with person/load detection and depth estimation"
+    }
+  ],
+  "video": "assets/video/lifting_dashboard_2.mp4",
+  "image": "assets/projects/lifting_pipeline.png"
+}

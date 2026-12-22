@@ -1,0 +1,11 @@
+{
+  "title_zh": "虚拟建筑安全助理",
+  "title_en": "Virtual Construction Safety Assistant",
+  "period": "2024–2026",
+  "text_zh": "与渠务署合作，读取工地 CCTV 实时识别高空作业违规并即时告警，可与安全人员问答。",
+  "text_en": "With DSD: reads site CCTV, flags work-at-height violations in real time and answers safety questions.",
+  "image": "assets/img/vcsa_concept.png",
+  "note_zh": "渠务署合作项目",
+  "note_en": "Collaboration with DSD",
+  "order": 30
+}

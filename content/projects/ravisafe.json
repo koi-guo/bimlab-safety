@@ -1,0 +1,11 @@
+{
+  "title_zh": "RAVISafe",
+  "title_en": "RAVISafe",
+  "period": "2026",
+  "text_zh": "检索增强的视觉语言大模型：先查找相关安全条文，再对照现场画面判断，并给出依据。",
+  "text_en": "A retrieval-augmented VLM that looks up the relevant safety clauses first, then checks the site image against them and cites its reasons.",
+  "image": "assets/img/vlm_floor_opening.png",
+  "note_zh": "",
+  "note_en": "",
+  "order": 20
+}

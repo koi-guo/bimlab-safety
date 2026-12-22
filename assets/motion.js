@@ -10,7 +10,7 @@
 
   /* ---------- show-more for long grids (index page) ---------- */
   [['.projects', 3, ['查看全部 {n} 个项目', '查看全部 {n} 個項目', 'Show all {n} projects']],
-   ['.awards', 3, ['查看全部 {n} 项荣誉', '查看全部 {n} 項榮譽', 'Show all {n} awards']],
+   ['.news', 4, ['查看全部 {n} 条动态', '查看全部 {n} 條動態', 'Show all {n} updates']],
    ['.vgrid', 4, ['查看全部 {n} 段视频', '查看全部 {n} 段視頻', 'Show all {n} videos']]].forEach(function (cfg) {
     var g = document.querySelector(cfg[0]); if (!g) return;
     var kids = Array.prototype.slice.call(g.children); if (kids.length <= cfg[1]) return;
@@ -34,7 +34,7 @@
   var header = document.querySelector('header.site');
   var prog = document.createElement('div'); prog.className = 'hdr-progress';
   if (header) header.appendChild(prog);
-  var secs = [['news', '最新亮点', '最新亮點', 'Highlights'], ['flagship', '旗舰成果', '旗艦成果', 'Flagship'],
+  var secs = [['news', '最新动态', '最新動態', 'What\'s new'], ['flagship', '旗舰研究', '旗艦研究', 'Flagship'],
     ['research', '研究方向', '研究方向', 'Research'], ['videos', '演示视频', '演示視頻', 'Demos'],
     ['projects', '项目', '項目', 'Projects'], ['awards', '荣誉与媒体', '榮譽與媒體', 'Awards & Media'],
     ['publications', '论文与专利', '論文與專利', 'Publications'], ['team', '团队', '團隊', 'Team']]
@@ -119,7 +119,7 @@
 
   /* ---------- scroll reveal with sibling stagger ---------- */
   var sel = ['.sec-head', '.flag-intro > *', '.modules > *', '.kpis > *', '.pilot', '.robot-strip', '.dirs > *', '.acc-item',
-    '.vfeature', '.vgrid > *', '.projects > *', '.lifting', '.awards > *', '.award-text', '.media-list > a', '.pubs > *',
+    '.vfeature', '.vgrid > *', '.projects > *', '.lifting', '.award-list', '.media-list > a', '.pubs > *',
     '.patents > *', '.ext', '.pi', '.people > *', '.alumni > *', '.news > *', '.stat'].join(',');
   var els = Array.prototype.slice.call(document.querySelectorAll(sel)).filter(function (e) { return !e.closest('.hero') && !e.classList.contains('more-hidden'); });
   els.forEach(function (e) {

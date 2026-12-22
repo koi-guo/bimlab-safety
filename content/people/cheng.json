@@ -1,0 +1,28 @@
+{
+  "name_en": "Prof. Jack C.P. CHENG",
+  "name_zh": "郑展鹏",
+  "group": "pi",
+  "level": "pi",
+  "role_zh": "教授、副系主任 · BIM Lab 主任",
+  "role_en": "Professor and Associate Head · Director, BIM Lab",
+  "join_year": null,
+  "leave_year": null,
+  "photo": "assets/team/cheng_jack.jpg",
+  "topic": "BIM, digital twins, AI and vision-language models for construction safety",
+  "bio_zh": "郑展鹏教授现任香港科技大学土木及环境工程学系副系主任及教授、BIM Lab主任、GREAT智慧城市研究院副院长，美国斯坦福大学博士。他现为香港建造业议会委员，并担任建筑信息模拟及建造数码化委员会主席及人工智能专责小组主席；2021年联合创办AutoSafe Limited，推动工地安全创新。",
+  "bio_en": "Prof. Jack C.P. Cheng is Associate Head and Professor of the Department of Civil and Environmental Engineering at HKUST, Director of the BIM Lab and Associate Director of the GREAT Smart Cities Institute. He received his PhD from Stanford University. He serves as a Council Member of the Construction Industry Council, chairing its Committee on BIM and Construction Digitalisation and its Task Force on AI, and co-founded AutoSafe Limited in 2021.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:cejcheng@ust.hk"
+    },
+    {
+      "label": "Homepage",
+      "url": "https://cejcheng.people.ust.hk/"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-1722-2617"
+    }
+  ]
+}

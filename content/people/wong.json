@@ -1,0 +1,32 @@
+{
+  "name_en": "Dr Peter Kok-Yiu WONG",
+  "name_zh": "黄觉尧",
+  "group": "current",
+  "level": "postdoc",
+  "role_zh": "博士后研究员",
+  "role_en": "Postdoctoral Fellow",
+  "join_year": 2018,
+  "leave_year": null,
+  "photo": "assets/team/wong_peter.jpg",
+  "topic": "Vision-language models for construction site safety monitoring",
+  "bio_zh": "黄觉尧博士本科与博士均以一级荣誉毕业于香港科技大学，并先后获研资局博士及博士后奖学金。他在 Computer-Aided Civil and Infrastructure Engineering、Automation in Construction 等期刊发表 15 篇以上论文，拥有 3 项美国专利，研究聚焦视觉语言大模型在工地安全监测中的应用，是虚拟建筑安全助理与 ViRoSafe 的核心成员。",
+  "bio_en": "Dr. Wong graduated with First-Class Honors from both undergraduate and PhD studies at HKUST, and received the very competitive UGC Fellowships for both PhD and Postdoctoral. Dr. Wong has published more than 15 articles in high-impact SCI journals (e.g. Computer-Aided Civil and Infrastructure Engineering, Automation in Construction), over 10 international conference papers, 3 U.S. patents with his software prototypes validated in real projects, and 1 book chapter about digital twin. His publications have received almost 800 citations so far. As post-doctoral fellow at HKUST, Dr. Wong has been the project coordinator, technical lead and software developer of around 10 large-scale research projects, and collaborated with various construction industry practitioners and government seniors.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:cekywong@ust.hk"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=Oq4OESsAAAAJ"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0003-1758-675X"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/peter-kok-yiu-wong-b7377825a/"
+    }
+  ]
+}

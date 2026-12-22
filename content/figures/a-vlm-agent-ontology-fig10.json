@@ -1,0 +1,8 @@
+{
+  "title_zh": "大模型生成的告警描述",
+  "title_en": "Descriptive alert messages from the VLM",
+  "direction": "A",
+  "image": "assets/fig/VLM-Agent-Ontology_Exp_Fig10_Alert-message-output.jpg",
+  "doi": "10.1016/j.autcon.2025.106305",
+  "order": 30
+}

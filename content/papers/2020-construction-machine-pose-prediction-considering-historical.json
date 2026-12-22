@@ -1,0 +1,11 @@
+{
+  "title": "Construction machine pose prediction considering historical motions and activity attributes using gated recurrent unit (GRU)",
+  "authors": "Han Luo; Mingzhu Wang; Peter Kok-Yiu Wong; Jingyuan Tang; Jack C.P. Cheng",
+  "year": 2020,
+  "venue": "Automation in Construction",
+  "type": "Journal",
+  "doi": "10.1016/j.autcon.2020.103444",
+  "direction": "E",
+  "featured": false,
+  "minor": false
+}

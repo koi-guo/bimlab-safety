@@ -1,0 +1,24 @@
+{
+  "name_en": "Dr Wei WEI",
+  "name_zh": "魏伟",
+  "group": "alumni",
+  "level": "postdoc",
+  "role_zh": "博士后校友 · 现为西安交通大学助理教授",
+  "role_en": "Postdoc alumnus · now Assistant Professor, Xi'an Jiaotong University",
+  "join_year": null,
+  "leave_year": 2026,
+  "photo": "assets/team/wei_wei.jpg",
+  "topic": "Intelligent construction safety and progress monitoring via computer vision and vision-language models",
+  "bio_zh": "魏伟博士毕业于同济大学土木工程专业，2024 年以访问博士生身份加入港科大 BIM Lab，2026 年任博士后研究员，现为西安交通大学助理教授。研究关注基于 AI 的智能化施工管控，包括利用计算机视觉与视觉语言大模型进行施工安全与进度监测。",
+  "bio_en": "Dr Wei Wei received his PhD in Civil Engineering from Tongji University. He joined the HKUST BIM Lab as a Visiting PhD Student in 2024 and became a Postdoctoral Researcher in 2026, and is now an Assistant Professor at Xi'an Jiaotong University. His research focuses on AI-enabled intelligent construction management, including construction safety and progress monitoring with computer vision and vision-language models.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:weilucky@ust.hk"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=WRVpwtQAAAAJ"
+    }
+  ]
+}

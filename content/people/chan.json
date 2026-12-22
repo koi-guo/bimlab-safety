@@ -1,0 +1,28 @@
+{
+  "name_en": "Jeff Chak-Fu CHAN",
+  "name_zh": "",
+  "group": "alumni",
+  "level": "mphil",
+  "role_zh": "哲学硕士校友（2022–2025）· 现于新加坡国立大学攻读博士",
+  "role_en": "MPhil alumnus (2022–2025) · now PhD student, National University of Singapore",
+  "join_year": null,
+  "leave_year": 2025,
+  "photo": "assets/team/chan_jeff.jpg",
+  "topic": "Smart construction, computer vision, vision-language and multimodal large language models, construction safety management",
+  "bio_zh": "Jeff 现为新加坡国立大学建筑环境系博士生。在港科大 BIM Lab 安全组攻读硕士期间，他研究领域增强的视觉语言大模型用于智能工地安全监测，成果获 ICCBEI 2025 最佳论文奖，并参与了获第 49 届日内瓦国际发明展金奖的创新项目。",
+  "bio_en": "Jeff Chan is currently a PhD student at the National University of Singapore (NUS). During his master's studies in the Safety Division of HKUST BIM Lab, his research focused on developing domain-enhanced vision-language models (VLMs) for intelligent construction safety monitoring. His research received the Best Paper Award at ICCBEI 2025 and contributed to a Gold Medal-winning innovation at the 49th International Exhibition of Inventions Geneva.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:asd617909109@gmail.com"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=rQAK68UAAAAJ"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jeff-chak-fu-chan-47424b136"
+    }
+  ]
+}

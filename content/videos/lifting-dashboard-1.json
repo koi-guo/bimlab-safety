@@ -1,0 +1,9 @@
+{
+  "title_zh": "吊装 3-3-3 监测",
+  "title_en": "Lifting 3-3-3 monitoring",
+  "text_zh": "自动判断吊离地面、悬停和安全距离。",
+  "text_en": "Checks lift-off, hover time and safe distance.",
+  "video": "assets/video/lifting_dashboard_1.mp4",
+  "poster": "assets/poster/lifting_dashboard_1.jpg",
+  "order": 20
+}

@@ -1,0 +1,24 @@
+{
+  "name_en": "Dr Mingzhu WANG",
+  "name_zh": "王明珠",
+  "group": "alumni",
+  "level": "phd",
+  "role_zh": "博士校友 · 现为香港城市大学助理教授",
+  "role_en": "PhD alumna · now Assistant Professor, City University of Hong Kong",
+  "join_year": null,
+  "leave_year": 2019,
+  "photo": "",
+  "topic": "Sewer inspection, construction safety, construction robotics",
+  "bio_zh": "王明珠博士于香港科技大学取得博士学位，曾任英国帝国理工学院研究员及拉夫堡大学讲师，现为香港城市大学助理教授，研究方向包括建造机器人、人机协作、智能资产检测及施工安全。",
+  "bio_en": "Dr. Mingzhu Wang obtained her PhD from HKUST. She then worked as a Research Associate at Imperial College London and a Lecturer at Loughborough University, and is now an Assistant Professor at City University of Hong Kong. Her research covers construction robotics, human-robot collaboration, intelligent built asset inspection and construction safety.",
+  "links": [
+    {
+      "label": "CityU profile",
+      "url": "https://scholars.cityu.edu.hk/en/persons/mwang489/"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0003-2622-1939"
+    }
+  ]
+}

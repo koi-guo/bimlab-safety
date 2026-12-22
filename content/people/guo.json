@@ -1,0 +1,32 @@
+{
+  "name_en": "Koi Xiaowen GUO",
+  "name_zh": "郭晓文",
+  "group": "current",
+  "level": "phd",
+  "role_zh": "博士研究生",
+  "role_en": "PhD Candidate",
+  "join_year": 2023,
+  "leave_year": null,
+  "photo": "assets/team/guo_xiaowen.jpg",
+  "topic": "VLM and RAG for construction safety compliance",
+  "bio_zh": "郭晓文（Koi）现为香港科技大学土木及环境工程学系博士候选人，导师为郑展鹏教授。她的研究聚焦视觉语言大模型（VLM）与检索增强生成（RAG）在工地安全监测与合规检查中的应用，已在《Automation in Construction》等SCI期刊及国际会议发表论文5篇以上。研究成果获i3CE 2026最佳论文奖、2026香港资讯及通讯科技奖学生创新（大专）优异证书，并作为ViRoSafe核心成员获2026建造业议会人工智能大奖（AI+安全）金奖。",
+  "bio_en": "Koi Xiaowen Guo is a PhD candidate in the Department of Civil and Environmental Engineering at HKUST, supervised by Prof. Jack C.P. Cheng. Her research focuses on vision-language models (VLMs) and retrieval-augmented generation (RAG) for construction site safety monitoring and compliance checking. Koi has published more than 5 articles in high-impact SCI journals (e.g., Automation in Construction) and international conference papers. Her research has won several awards: the Best Paper Award at i3CE 2026, a Certificate of Merit (Student Innovation, Higher Education) at the 2026 Hong Kong ICT Awards, and, as a core team member of ViRoSafe, a Gold Award (AI + Safety) at the 2026 CIC AI Awards. ",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:xguoaw@connect.ust.hk"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=kxBNwEEAAAAJ"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0002-2000-4255"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/koi-guo"
+    }
+  ]
+}

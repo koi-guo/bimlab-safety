@@ -1,0 +1,8 @@
+{
+  "title_zh": "跨摄像头人员重识别",
+  "title_en": "Cross-camera person re-identification",
+  "direction": "E",
+  "image": "assets/fig/Pedestrian-ReID-Trajectory_Exp_Fig08_Identity-mapping-across-cameras.jpg",
+  "doi": "10.1111/mice.12750",
+  "order": 40
+}

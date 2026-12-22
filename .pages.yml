@@ -1,0 +1,1019 @@
+# 网站后台 (Pages CMS) 的表单设置。改动内容请用后台，不需要改这个文件。
+media:
+- name: images
+  label: 网站图片
+  input: assets/img
+  output: assets/img
+  categories:
+  - image
+  rename: safe
+- name: team
+  label: 成员照片
+  input: assets/team
+  output: assets/team
+  categories:
+  - image
+  rename: safe
+- name: figures
+  label: 论文插图
+  input: assets/fig
+  output: assets/fig
+  categories:
+  - image
+  rename: safe
+- name: posters
+  label: 视频封面
+  input: assets/poster
+  output: assets/poster
+  categories:
+  - image
+  rename: safe
+- name: videos
+  label: 视频
+  input: assets/video
+  output: assets/video
+  categories:
+  - video
+  rename: safe
+settings:
+  content:
+    merge: true
+content:
+- name: projects
+  label: 项目
+  type: collection
+  path: content/projects
+  format: json
+  filename: '{fields.title_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - title_zh
+    - period
+    - order
+    primary: title_zh
+    sort:
+    - order
+    - title_zh
+    search:
+    - title_zh
+    - title_en
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title_zh
+    label: 项目名称（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: title_en
+    label: 项目名称（English）
+    type: string
+    required: true
+  - name: period
+    label: 年份
+    type: string
+    description: 例如 2026 或 2025–2027
+    required: true
+  - name: text_zh
+    label: 一两句话介绍（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: text_en
+    label: 一两句话介绍（English）
+    type: text
+    required: true
+  - name: image
+    label: 图片（选填）
+    type: image
+    description: 请选一张网站上还没用过的图，论文插图请放到“研究图集”
+    options:
+      media: images
+  - name: note_zh
+    label: 合作方或出处（选填）（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+  - name: note_en
+    label: 合作方或出处（选填）（English）
+    type: string
+  - name: link
+    label: 链接（选填）
+    type: string
+    description: 以 https:// 开头
+  - name: order
+    label: 排序
+    type: number
+    description: 数字越小越靠前。新内容留空，会自动排在最前面。
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: awards
+  label: 奖项
+  type: collection
+  path: content/awards
+  format: json
+  filename: '{fields.year}-{fields.name_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - name_zh
+    - year
+    primary: name_zh
+    sort:
+    - year
+    - name_zh
+    search:
+    - name_zh
+    - name_en
+    default:
+      sort: year
+      order: desc
+  fields:
+  - name: name_zh
+    label: 奖项名称（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: name_en
+    label: 奖项名称（English）
+    type: string
+    required: true
+  - name: year
+    label: 年份
+    type: number
+    required: true
+  - name: link
+    label: 链接（选填）
+    type: string
+    description: 以 https:// 开头
+  - name: order
+    label: 排序
+    type: number
+    description: 数字越小越靠前。新内容留空，会自动排在最前面。
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: papers
+  label: 论文
+  type: collection
+  path: content/papers
+  format: json
+  filename: '{fields.title}.json'
+  subfolders: false
+  view:
+    fields:
+    - title
+    - year
+    - direction
+    - type
+    primary: title
+    sort:
+    - year
+    - title
+    search:
+    - title
+    - authors
+    - venue
+    default:
+      sort: year
+      order: desc
+  fields:
+  - name: title
+    label: 论文题目
+    type: string
+    required: true
+  - name: authors
+    label: 作者
+    type: string
+    description: 用逗号分隔
+    required: true
+  - name: year
+    label: 年份
+    type: number
+    required: true
+  - name: venue
+    label: 期刊或会议名称
+    type: string
+    required: true
+  - name: type
+    label: 类型
+    type: select
+    options:
+      values:
+      - value: Journal
+        label: 期刊论文
+      - value: Conference
+        label: 会议论文
+      - value: Book chapter
+        label: 书章
+      - value: Preprint
+        label: 预印本
+    required: true
+  - name: doi
+    label: DOI
+    type: string
+    description: 例如 10.1016/j.autcon.2025.106490
+  - name: direction
+    label: 研究方向
+    type: select
+    options:
+      values:
+      - value: A
+        label: A · 施工现场安全监测与合规
+      - value: B
+        label: B · 消防安全与应急响应
+      - value: C
+        label: C · 结构与基础设施检测运维
+      - value: D
+        label: D · 灾害风险与城市安全
+      - value: E
+        label: E · 安全支撑技术
+    required: true
+  - name: featured
+    label: 放在首页“代表论文”
+    type: boolean
+  - name: minor
+    label: 郑教授不是第一、最后或通讯作者（会排到最后，不放首页）
+    type: boolean
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: people
+  label: 成员与校友
+  type: collection
+  path: content/people
+  format: json
+  filename: '{fields.name_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - name_en
+    - name_zh
+    - group
+    - role_zh
+    primary: name_en
+    sort:
+    - group
+    - name_en
+    search:
+    - name_en
+    - name_zh
+    default:
+      sort: group
+      order: asc
+  fields:
+  - name: name_en
+    label: 英文名
+    type: string
+    description: 姓氏大写，例如 Koi Xiaowen GUO
+    required: true
+  - name: name_zh
+    label: 中文名
+    type: string
+    description: 不确定就留空，网站会显示英文名
+  - name: group
+    label: 分组
+    type: select
+    description: 毕业或离开时改成“校友”
+    options:
+      values:
+      - value: current
+        label: 现任成员
+      - value: alumni
+        label: 校友
+      - value: pi
+        label: 实验室主任
+    required: true
+  - name: level
+    label: 级别（决定排列顺序）
+    type: select
+    options:
+      values:
+      - value: rap
+        label: 研究助理教授
+      - value: postdoc
+        label: 博士后
+      - value: ra
+        label: 研究员 / 研究助理
+      - value: phd
+        label: 博士
+      - value: mphil
+        label: 硕士
+      - value: other
+        label: 其他
+      - value: pi
+        label: 实验室主任
+    required: true
+  - name: role_zh
+    label: 显示的职位（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: role_en
+    label: 显示的职位（English）
+    type: string
+    required: true
+  - name: join_year
+    label: 入组年份
+    type: number
+    description: 现任成员按级别、再按入组年份排列
+  - name: leave_year
+    label: 毕业或离开年份
+    type: number
+    description: 校友按级别、再按这个年份排列
+  - name: photo
+    label: 头像（选填）
+    type: image
+    description: 没有照片会显示灰色头像
+    options:
+      media: team
+  - name: topic
+    label: 研究兴趣（English）
+    type: string
+  - name: bio_zh
+    label: 个人简介（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: bio_en
+    label: 个人简介（English）
+    type: text
+  - name: links
+    label: 邮箱与主页链接
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{label}'
+    fields:
+    - name: label
+      label: 名称
+      type: string
+      description: 例如 Email、Google Scholar
+      required: true
+    - name: url
+      label: 链接
+      type: string
+      description: 邮箱请写成 mailto:name@ust.hk
+      required: true
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: news
+  label: 最新动态
+  type: collection
+  path: content/news
+  format: json
+  filename: '{fields.title_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - title_zh
+    - date
+    - order
+    primary: title_zh
+    sort:
+    - date
+    - title_zh
+    search:
+    - title_zh
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: title_zh
+    label: 标题（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: title_en
+    label: 标题（English）
+    type: string
+    required: true
+  - name: date
+    label: 时间
+    type: string
+    description: 例如 2026-12
+    required: true
+  - name: text_zh
+    label: 一句话说明（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: text_en
+    label: 一句话说明（English）
+    type: text
+  - name: link
+    label: 链接（选填）
+    type: string
+    description: 以 https:// 开头
+  - name: image
+    label: 图片（选填）
+    type: image
+    options:
+      media: images
+  - name: order
+    label: 排序
+    type: number
+    description: 数字越小越靠前。新内容留空，会自动排在最前面。
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: media
+  label: 媒体报道
+  type: collection
+  path: content/media
+  format: json
+  filename: '{fields.title_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - title_zh
+    - outlet
+    - date
+    primary: title_zh
+    sort:
+    - date
+    - title_zh
+    search:
+    - title_zh
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: title_zh
+    label: 标题（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: title_en
+    label: 标题（English）
+    type: string
+    required: true
+  - name: outlet
+    label: 媒体名称
+    type: string
+    required: true
+  - name: date
+    label: 时间
+    type: string
+    description: 例如 2024-10，会按时间自动排列
+  - name: link
+    label: 链接（选填）
+    type: string
+    description: 以 https:// 开头
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: patents
+  label: 专利
+  type: collection
+  path: content/patents
+  format: json
+  filename: '{fields.number}.json'
+  subfolders: false
+  view:
+    fields:
+    - number
+    - title
+    - status_zh
+    primary: number
+    sort:
+    - order
+    - number
+    search:
+    - number
+    - title
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: number
+    label: 专利号
+    type: string
+    required: true
+  - name: title
+    label: 专利名称
+    type: string
+    required: true
+  - name: inventors
+    label: 发明人
+    type: string
+  - name: region_zh
+    label: 地区（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: region_en
+    label: 地区（English）
+    type: string
+    required: true
+  - name: granted
+    label: 已授权（会显示在首页）
+    type: boolean
+  - name: status_zh
+    label: 状态（简体中文）
+    type: string
+    description: 例如 已授权 2025
+    required: true
+  - name: status_en
+    label: 状态（English）
+    type: string
+    required: true
+  - name: order
+    label: 排序
+    type: number
+    description: 数字越小越靠前。新内容留空，会自动排在最前面。
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: videos
+  label: 演示视频
+  type: collection
+  path: content/videos
+  format: json
+  filename: '{fields.title_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - title_zh
+    - order
+    primary: title_zh
+    sort:
+    - order
+    - title_zh
+    search:
+    - title_zh
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title_zh
+    label: 标题（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: title_en
+    label: 标题（English）
+    type: string
+    required: true
+  - name: text_zh
+    label: 一句话说明（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: text_en
+    label: 一句话说明（English）
+    type: text
+  - name: video
+    label: 视频（mp4）
+    type: file
+    description: 每段视频只用一次，避免重复
+    options:
+      media: videos
+      extensions:
+      - mp4
+  - name: poster
+    label: 封面图（选填）
+    type: image
+    options:
+      media: posters
+  - name: order
+    label: 排序
+    type: number
+    description: 数字越小越靠前。新内容留空，会自动排在最前面。
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: figures
+  label: 研究图集
+  type: collection
+  path: content/figures
+  format: json
+  filename: '{fields.title_en}.json'
+  subfolders: false
+  view:
+    fields:
+    - title_zh
+    - direction
+    - order
+    primary: title_zh
+    sort:
+    - direction
+    - title_zh
+    search:
+    - title_zh
+    default:
+      sort: direction
+      order: asc
+  fields:
+  - name: title_zh
+    label: 关键词（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: title_en
+    label: 关键词（English）
+    type: string
+    required: true
+  - name: direction
+    label: 研究方向
+    type: select
+    options:
+      values:
+      - value: A
+        label: A · 施工现场安全监测与合规
+      - value: B
+        label: B · 消防安全与应急响应
+      - value: C
+        label: C · 结构与基础设施检测运维
+      - value: D
+        label: D · 灾害风险与城市安全
+      - value: E
+        label: E · 安全支撑技术
+    required: true
+  - name: image
+    label: 论文插图
+    type: image
+    options:
+      media: figures
+    required: true
+  - name: doi
+    label: 来源论文 DOI
+    type: string
+    description: 图片下方会注明出处
+    required: true
+  - name: order
+    label: 排序
+    type: number
+    description: 数字越小越靠前。新内容留空，会自动排在最前面。
+  - name: hidden
+    label: 暂时隐藏（不在网站上显示）
+    type: boolean
+- name: settings
+  label: 首页文字与联系方式
+  type: file
+  path: content/settings.json
+  format: json
+  fields:
+  - name: hero_title_zh
+    label: 首页大标题（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: hero_title_en
+    label: 首页大标题（English）
+    type: text
+    required: true
+  - name: hero_text_zh
+    label: 首页介绍（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+    required: true
+  - name: hero_text_en
+    label: 首页介绍（English）
+    type: text
+    required: true
+  - name: hero_video
+    label: 首页视频
+    type: file
+    options:
+      media: videos
+      extensions:
+      - mp4
+  - name: stats
+    label: 首页数字（论文和专利数量会自动计算）
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{number} {label_zh}'
+    fields:
+    - name: number
+      label: 数字
+      type: string
+      required: true
+    - name: label_zh
+      label: 说明（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: label_en
+      label: 说明（English）
+      type: string
+  - name: contacts
+    label: 联系邮箱
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{email}'
+    fields:
+    - name: name
+      label: 姓名（不显示，方便辨认）
+      type: string
+    - name: email
+      label: 邮箱
+      type: string
+      required: true
+  - name: address_zh
+    label: 地址（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: address_en
+    label: 地址（English）
+    type: text
+  - name: about_zh
+    label: 页脚介绍（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: about_en
+    label: 页脚介绍（English）
+    type: text
+  - name: partners_zh
+    label: 合作伙伴（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: partners_en
+    label: 合作伙伴（English）
+    type: text
+- name: flagship
+  label: 旗舰研究 ViRoSafe
+  type: file
+  path: content/flagship.json
+  format: json
+  fields:
+  - name: name
+    label: 名称
+    type: string
+    required: true
+  - name: intro_zh
+    label: 介绍（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: intro_en
+    label: 介绍（English）
+    type: text
+  - name: kpis
+    label: 关键指标
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{value_zh}'
+    fields:
+    - name: value_zh
+      label: 数值（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: value_en
+      label: 数值（English）
+      type: string
+    - name: label_zh
+      label: 说明（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: label_en
+      label: 说明（English）
+      type: string
+  - name: kpi_note_zh
+    label: 指标说明（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: kpi_note_en
+    label: 指标说明（English）
+    type: text
+  - name: film
+    label: 介绍短片
+    type: file
+    options:
+      media: videos
+      extensions:
+      - mp4
+  - name: film_text_zh
+    label: 短片说明（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+  - name: film_text_en
+    label: 短片说明（English）
+    type: string
+  - name: modules
+    label: 系统模块
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title_zh}'
+    fields:
+    - name: title_zh
+      label: 名称（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: title_en
+      label: 名称（English）
+      type: string
+    - name: text_zh
+      label: 说明（简体中文）
+      type: text
+      description: 繁体版会自动生成，不用另外填
+    - name: text_en
+      label: 说明（English）
+      type: text
+    - name: video
+      label: 视频（视频和图片二选一）
+      type: file
+      options:
+        media: videos
+        extensions:
+        - mp4
+    - name: image
+      label: 图片
+      type: image
+      options:
+        media: images
+  - name: pilot_title_zh
+    label: 试点工地（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+  - name: pilot_title_en
+    label: 试点工地（English）
+    type: string
+  - name: pilot_points
+    label: 试点说明
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{zh}'
+    fields:
+    - name: zh
+      label: 简体中文
+      type: text
+    - name: en
+      label: English
+      type: text
+  - name: pilot_images
+    label: 试点照片（4 张）
+    type: image
+    options:
+      media: images
+      multiple:
+        max: 8
+  - name: robot_title_zh
+    label: 机器人实测标题（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+  - name: robot_title_en
+    label: 机器人实测标题（English）
+    type: string
+  - name: robot_text_zh
+    label: 机器人实测说明（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: robot_text_en
+    label: 机器人实测说明（English）
+    type: text
+  - name: robot_clips
+    label: 机器人视频（建议 3 段）
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title_zh}'
+    fields:
+    - name: video
+      label: 视频
+      type: file
+      options:
+        media: videos
+        extensions:
+        - mp4
+    - name: title_zh
+      label: 能力名称（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: title_en
+      label: 能力名称（English）
+      type: string
+- name: lifting
+  label: 吊装安全专题
+  type: file
+  path: content/lifting.json
+  format: json
+  fields:
+  - name: title_zh
+    label: 标题（简体中文）
+    type: string
+    description: 繁体版会自动生成，不用另外填
+  - name: title_en
+    label: 标题（English）
+    type: string
+  - name: text_zh
+    label: 介绍（简体中文）
+    type: text
+    description: 繁体版会自动生成，不用另外填
+  - name: text_en
+    label: 介绍（English）
+    type: text
+  - name: steps
+    label: 步骤
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{zh}'
+    fields:
+    - name: zh
+      label: 简体中文
+      type: text
+      description: 两边加 ** 的文字会变粗体
+    - name: en
+      label: English
+      type: text
+  - name: video
+    label: 视频
+    type: file
+    options:
+      media: videos
+      extensions:
+      - mp4
+  - name: image
+    label: 图片
+    type: image
+    options:
+      media: images
+- name: directions
+  label: 五个研究方向
+  type: file
+  path: content/directions.json
+  format: json
+  fields:
+  - name: items
+    label: 研究方向
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{code} · {title_zh}'
+    fields:
+    - name: code
+      label: 代号（请勿修改）
+      type: string
+      readonly: true
+    - name: title_zh
+      label: 名称（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: title_en
+      label: 名称（English）
+      type: string
+    - name: text_zh
+      label: 介绍（简体中文）
+      type: text
+      description: 繁体版会自动生成，不用另外填
+    - name: text_en
+      label: 介绍（English）
+      type: text
+    - name: cover
+      label: 封面图
+      type: image
+      options:
+        media: figures
+- name: extended
+  label: 延伸应用
+  type: file
+  path: content/extended.json
+  format: json
+  fields:
+  - name: items
+    label: 内容
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title_zh}'
+    fields:
+    - name: title_zh
+      label: 名称（简体中文）
+      type: string
+      description: 繁体版会自动生成，不用另外填
+    - name: title_en
+      label: 名称（English）
+      type: string
+    - name: text_zh
+      label: 说明（简体中文）
+      type: text
+      description: 繁体版会自动生成，不用另外填
+    - name: text_en
+      label: 说明（English）
+      type: text
+    - name: video
+      label: 视频（视频和图片二选一）
+      type: file
+      options:
+        media: videos
+        extensions:
+        - mp4
+    - name: image
+      label: 图片
+      type: image
+      options:
+        media: images

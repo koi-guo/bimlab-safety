@@ -1,0 +1,20 @@
+{
+  "name_en": "Bing SUN",
+  "name_zh": "孙冰",
+  "group": "current",
+  "level": "phd",
+  "role_zh": "博士研究生",
+  "role_en": "PhD Student",
+  "join_year": 2025,
+  "leave_year": null,
+  "photo": "assets/team/sun_bing.jpg",
+  "topic": "Image and point-cloud analysis for construction safety",
+  "bio_zh": "孙冰毕业于重庆大学，2025 年起于香港科技大学攻读博士学位，研究图像与点云分析在施工安全中的应用，在 Automation in Construction 等期刊及国际会议发表论文多篇，参与多项国家级及省部级科研项目。",
+  "bio_en": "Sun Bing, a Chongqing University graduate and HKUST PhD student since 2025, has published at least three articles in SCI journals (e.g., Automation in Construction, Journal of Management in Construction) and at least three international conference papers. She has contributed to the application and implementation of several national and provincial/ministerial research projects, as well as the development of industry standards. She has received the National Scholarship and the Chongqing Outstanding Graduate Award.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:bsunaq@connect.ust.hk"
+    }
+  ]
+}

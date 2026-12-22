@@ -1,0 +1,9 @@
+{
+  "title_zh": "巡检路线规划与遥控",
+  "title_en": "Route planning and remote control",
+  "text_zh": "在电脑上规划路线，也可随时接管机器人。",
+  "text_en": "Plan a route on a computer, or take over the robot at any time.",
+  "video": "assets/video/robot_ui_control.mp4",
+  "poster": "assets/poster/robot_ui_control.jpg",
+  "order": 30
+}

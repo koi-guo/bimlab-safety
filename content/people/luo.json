@@ -1,0 +1,24 @@
+{
+  "name_en": "Dr Han LUO",
+  "name_zh": "Han LUO",
+  "group": "alumni",
+  "level": "phd",
+  "role_zh": "博士校友 · 现就职于中国三峡投资管理有限公司",
+  "role_en": "PhD alumna · now at China Three Gorges Investment Management Co., Ltd.",
+  "join_year": null,
+  "leave_year": 2021,
+  "photo": "assets/team/luo_han.jpg",
+  "topic": "Construction machine pose estimation and prediction for site safety",
+  "bio_zh": "Han Luo 博士于香港科技大学取得博士学位，研究以计算机视觉与深度学习自动监测施工机械姿态，包括当前姿态估计、未来姿态预测和工地安全评估，现就职于中国三峡投资管理有限公司。",
+  "bio_en": "Dr Han Luo completed her PhD at HKUST on automated construction machine pose monitoring using computer vision and deep learning, covering current pose estimation, future pose prediction and site safety evaluation. She now works at China Three Gorges Investment Management Co., Ltd.",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=VFzScRYAAAAJ"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/han-luo-b83ab2125"
+    }
+  ]
+}

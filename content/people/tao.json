@@ -1,0 +1,20 @@
+{
+  "name_en": "Dr Xingyu (Turbe) TAO",
+  "name_zh": "陶星宇",
+  "group": "alumni",
+  "level": "phd",
+  "role_zh": "博士校友（2019–2023）、博士后（2023–2024）、研究助理教授（2024–2025）· 现为香港理工大学助理教授",
+  "role_en": "PhD (2019–2023), Postdoc (2023–2024), Research Assistant Professor (2024–2025) · now Assistant Professor, PolyU",
+  "join_year": null,
+  "leave_year": 2023,
+  "photo": "assets/team/tao_xingyu.jpg",
+  "topic": "BIM-based design collaboration, blockchain, digital twin",
+  "bio_zh": "陶星宇博士现为香港理工大学建设管理与智能系助理教授，研究方向包括建造数字化、BIM、网络安全感知的协同设计、人机协作与具身智能。在港科大 BIM Lab 期间先后为博士生、博士后及研究助理教授，研究基于 BIM 的设计协同、区块链与数字孪生。",
+  "bio_en": "Dr. Xingyu Tao is an Assistant Professor in the Department of Construction Management and Intelligence at The Hong Kong Polytechnic University (PolyU). His research focuses on construction digitalization, BIM, cybersecurity-aware collaboration, human-robot collaboration, and embodied intelligence.",
+  "links": [
+    {
+      "label": "PolyU profile",
+      "url": "https://research.polyu.edu.hk/en/persons/xingyu-tao/"
+    }
+  ]
+}

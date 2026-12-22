@@ -1,0 +1,8 @@
+{
+  "title_zh": "结构健康监测传感节点",
+  "title_en": "Structural health monitoring sensor node",
+  "direction": "C",
+  "image": "assets/fig/BLE-Mesh-SHM_Site_Fig10_Sensor-node-hardware.jpg",
+  "doi": "10.1016/j.autcon.2022.104355",
+  "order": 40
+}

@@ -1,0 +1,32 @@
+{
+  "name_en": "Dr Zhengyi (Joey) CHEN",
+  "name_zh": "陈铮一",
+  "group": "alumni",
+  "level": "phd",
+  "role_zh": "博士校友（2021–2024）· 现为东南大学教授",
+  "role_en": "PhD alumnus (2021–2024) · now Professor, Southeast University",
+  "join_year": null,
+  "leave_year": 2024,
+  "photo": "assets/team/chen_zhengyi.jpg",
+  "topic": "Construction robotics",
+  "bio_zh": "陈铮一博士现为东南大学土木工程学院及未来技术学院教授，领导具身推理与机器人实验室（ER² Lab）。他于香港科技大学取得博士学位，并曾在普林斯顿大学从事博士后研究，目前研究聚焦复杂工程环境中的具身智能。",
+  "bio_en": "Dr. Zhengyi Chen is a Professor at Southeast University and leads the Embodied Reasoning & Robotics Lab (ER² Lab). He received his Ph.D. from HKUST and conducted postdoctoral research at Princeton University. His current research focuses on embodied intelligence for complex engineering environments.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:zhengyi.chen@seu.edu.cn"
+    },
+    {
+      "label": "Personal website",
+      "url": "https://www.seuczy.com"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/zhengyi-chen"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=NC8PZVQAAAAJ"
+    }
+  ]
+}

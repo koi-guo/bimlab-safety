@@ -1,0 +1,34 @@
+{
+  "hero_title_zh": "让每一个工地\n更安全",
+  "hero_title_en": "AI for safer\nconstruction sites",
+  "hero_text_zh": "我们把视觉语言大模型、机器人巡检和数字孪生带到真实工地，让安全检查从抽查变成全天候、可解释、可追溯。",
+  "hero_text_en": "We bring vision-language models, robotic inspection and digital twins to real sites, turning spot checks into round-the-clock, explainable safety monitoring.",
+  "hero_video": "assets/video/hero_robot_run.mp4",
+  "stats": [
+    {
+      "number": "6+",
+      "label_zh": "项与特区政府部门的合作",
+      "label_en": "collaborations with HKSAR government departments"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Prof. Jack C.P. Cheng",
+      "email": "cejcheng@ust.hk"
+    },
+    {
+      "name": "Koi Xiaowen Guo",
+      "email": "xguoaw@connect.ust.hk"
+    },
+    {
+      "name": "Bing Sun",
+      "email": "bsunaq@connect.ust.hk"
+    }
+  ],
+  "address_zh": "香港九龙清水湾 香港科技大学\n土木及环境工程学系 4604 室",
+  "address_en": "Room 4604, Dept. of Civil and Environmental Engineering\nHKUST, Clear Water Bay, Kowloon, Hong Kong",
+  "about_zh": "香港科技大学 BIM Lab 由郑展鹏教授领导，研究建筑信息模拟、数字孪生、人工智能与机器人在建造及建筑安全中的应用。",
+  "about_en": "HKUST BIM Lab, led by Prof. Jack C.P. Cheng, studies BIM, digital twins, AI and robotics for safer construction and buildings.",
+  "partners_zh": "渠务署 · 建造业议会 · 土木工程拓展署 · 机电工程署 · 香港铁路有限公司 · 研究资助局 · InnoHK 香港建造机器人研究中心",
+  "partners_en": "Drainage Services Department · Construction Industry Council · Civil Engineering and Development Department · EMSD · MTR Corporation · Research Grants Council · InnoHK HKCRC"
+}

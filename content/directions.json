@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "code": "A",
+      "title_zh": "施工现场安全监测与合规",
+      "title_en": "Site Safety Monitoring & Compliance",
+      "text_zh": "用视觉语言大模型、检索增强生成和多摄像头视觉分析，自动识别高空作业、吊装、个人防护装备等违规行为，并给出可解释的整改建议。",
+      "text_en": "Vision-language models, retrieval-augmented generation and multi-camera video analytics that detect work-at-height, lifting and PPE violations and explain how to fix them.",
+      "cover": "assets/fig/VLM-BiRAG-Compliance_Site_Fig19_Case-working-on-crane.jpg"
+    },
+    {
+      "code": "B",
+      "title_zh": "消防安全与应急响应",
+      "title_en": "Fire Safety & Emergency Response",
+      "text_zh": "结合 BIM、知识图谱与大语言模型，支持消防设备自动巡检、疏散路径规划和建筑应急决策。",
+      "text_en": "BIM, knowledge graphs and large language models for fire-safety equipment inspection, evacuation planning and building emergency decisions.",
+      "cover": "assets/fig/Fire-Evacuation-CCTV-Graph_Exp_Fig14_AR-evacuation-navigation.jpg"
+    },
+    {
+      "code": "C",
+      "title_zh": "结构与基础设施检测运维",
+      "title_en": "Structure & Infrastructure Inspection",
+      "text_zh": "以深度学习、无人机和四足机器人对下水道、桥梁和建筑设施进行自动检测，及早发现安全隐患。",
+      "text_en": "Deep learning, drones and quadruped robots that inspect sewers, bridges and building facilities to catch defects early.",
+      "cover": "assets/fig/Quadruped-Robot-Inspection_Site_Fig11_Robot-with-sensors.jpg"
+    },
+    {
+      "code": "D",
+      "title_zh": "灾害风险与城市安全",
+      "title_en": "Disaster Risk & Urban Safety",
+      "text_zh": "面向城市内涝、山体滑坡和隧道岩土风险的智能感知与风险建模，并探索大语言模型在灾害管理中的应用。",
+      "text_en": "AI sensing and risk modelling for urban flooding, landslides and tunnelling geotechnical risk, and large language models for disaster management.",
+      "cover": "assets/fig/Landslide-UAV-GS_Fig_Fig02_Framework.png"
+    },
+    {
+      "code": "E",
+      "title_zh": "安全支撑技术",
+      "title_en": "Enabling Technologies",
+      "text_zh": "施工机械姿态估计、跨摄像头人员重识别、室内定位与监控摄像机布设，为安全监测提供底层能力。",
+      "text_en": "Construction-machine pose estimation, cross-camera person re-identification, indoor positioning and camera placement that underpin safety monitoring.",
+      "cover": "assets/fig/Equipment-Pose-Estimation_Exp_Fig13_Pose-estimation-results.jpg"
+    }
+  ]
+}

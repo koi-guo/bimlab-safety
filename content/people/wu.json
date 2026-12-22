@@ -1,0 +1,24 @@
+{
+  "name_en": "Yifan WU",
+  "name_zh": "吴一帆",
+  "group": "current",
+  "level": "phd",
+  "role_zh": "博士研究生",
+  "role_en": "PhD Student",
+  "join_year": 2024,
+  "leave_year": null,
+  "photo": "assets/team/wu_yifan.jpg",
+  "topic": "Computer vision and VLMs for crane lifting safety",
+  "bio_zh": "吴一帆毕业于东南大学，现为香港科技大学博士研究生，研究计算机视觉与视觉语言大模型在塔吊吊装安全监测中的应用，在 SCI 期刊及国际会议发表论文多篇，是 RAVISafe 与 ViRoSafe 团队成员。",
+  "bio_en": "Wu Yifan graduated from Southeast University and is currently a PhD student at the Hong Kong University of Science and Technology. He has published at least two papers in SCI journals and two papers in international conferences. He has participated in the application for National Natural Science Foundation of China projects and the completion of provincial/ministerial-level projects, as well as the formulation of industry standards for smart construction sites and remote tower cranes. He has received the Jiangsu Outstanding Graduation Thesis Award and multiple competition awards and scholarships.",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:ywuhj@connect.ust.hk"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0007-8594-1553"
+    }
+  ]
+}

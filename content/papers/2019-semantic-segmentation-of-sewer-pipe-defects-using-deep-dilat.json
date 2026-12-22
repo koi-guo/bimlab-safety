@@ -1,0 +1,11 @@
+{
+  "title": "Semantic Segmentation of Sewer Pipe Defects Using Deep Dilated Convolutional Neural Network",
+  "authors": "Mingzhu Wang; Jack C.P. Cheng",
+  "year": 2019,
+  "venue": "ISARC 2019",
+  "type": "Conference",
+  "doi": "10.22260/isarc2019/0078",
+  "direction": "C",
+  "featured": false,
+  "minor": false
+}

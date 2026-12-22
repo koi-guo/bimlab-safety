@@ -1,0 +1,8 @@
+{
+  "title_zh": "下水道多类缺陷语义分割",
+  "title_en": "Semantic segmentation of sewer defects",
+  "direction": "C",
+  "image": "assets/fig/Sewer-DilaSeg-CRF_Exp_Fig11_Multi-defect-segmentation.jpg",
+  "doi": "10.1111/mice.12481",
+  "order": 70
+}

@@ -1,0 +1,20 @@
+{
+  "name_en": "Issac Pak-Him LEUNG",
+  "name_zh": "",
+  "group": "alumni",
+  "level": "mphil",
+  "role_zh": "哲学硕士校友 · AutoSafe 联合创办人兼行政总裁",
+  "role_en": "MPhil alumnus · Co-founder & CEO, AutoSafe",
+  "join_year": null,
+  "leave_year": 2022,
+  "photo": "",
+  "topic": "Computer vision for site safety monitoring",
+  "bio_zh": "Issac 于香港科技大学取得土木工程学士（2019）及哲学硕士（2022）学位，共同发明基于工人重识别与 PPE 分类的工地安全合规视觉监测技术（美国专利 US 12,354,361 B2；2023 日内瓦金奖），并联合创办 AI 工地安全公司 AutoSafe。",
+  "bio_en": "Issac Leung received his BEng (2019) and MPhil (2022) in Civil Engineering from HKUST. He co-founded AutoSafe, an AI company for construction site safety, which won the 2022 HKUST-Sino One Million Dollar Entrepreneurship Competition. He co-invented the vision-based site safety compliance monitoring system (US 12,354,361 B2; Geneva 2023 Gold Medal).",
+  "links": [
+    {
+      "label": "HKUST profile",
+      "url": "https://fytgs.hkust.edu.hk/node/1580"
+    }
+  ]
+}

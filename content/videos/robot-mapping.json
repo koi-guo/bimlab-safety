@@ -1,0 +1,9 @@
+{
+  "title_zh": "边走边建图",
+  "title_en": "Mapping on the move",
+  "text_zh": "机器人巡检时实时生成环境地图。",
+  "text_en": "The robot builds a map of its surroundings as it patrols.",
+  "video": "assets/video/robot_mapping.mp4",
+  "poster": "assets/poster/robot_mapping.jpg",
+  "order": 40
+}

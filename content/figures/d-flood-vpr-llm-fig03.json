@@ -1,0 +1,8 @@
+{
+  "title_zh": "大语言模型引导的洪水街景图像定位",
+  "title_en": "LLM-guided geo-localization of flood imagery",
+  "direction": "D",
+  "image": "assets/fig/Flood-VPR-LLM_Fig_Fig03_Framework.jpg",
+  "doi": "10.1016/j.compenvurbsys.2026.102434",
+  "order": 10
+}

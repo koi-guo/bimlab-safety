@@ -1,0 +1,11 @@
+{
+  "title_zh": "工人重识别 + PPE 视觉监测",
+  "title_en": "Worker re-ID + PPE monitoring",
+  "period": "2020–2022",
+  "text_zh": "多摄像头工人重识别与个人防护装备分类，自动生成违规事件报告。",
+  "text_en": "Multi-camera worker re-identification and PPE classification with automatic incident reports.",
+  "image": "assets/fig/PPE-ReID-Monitoring_Site_Fig10_Camera-layout-DSD-site.jpg",
+  "note_zh": "美国专利 US 12,354,361 B2",
+  "note_en": "US Patent 12,354,361 B2",
+  "order": 40
+}
