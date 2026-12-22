@@ -148,7 +148,6 @@ def footer():
     <div>
       <h4>{T("合作伙伴", "Partners")}</h4>
       <p>{F(S, "partners")}</p>
-      <p><a href="https://digitaltwin.hkust.edu.hk/" target="_blank" rel="noopener">{T("组内数字孪生网站", "Our Digital Twin website")} ↗</a></p>
     </div>
   </div>
   <div class="fine">{T("论文配图版权归原出版社或作者所有，图下注明出处 DOI，仅用于学术展示。照片与视频由 BIM Lab 提供。",
@@ -285,7 +284,7 @@ def projects():
     return f"""
 <section id="projects"><div class="wrap">
   <div class="sec-head"><div><div class="kicker">{T("项目", "Projects")}</div><h2>{T("从研究到工地", "From research to real sites")}</h2></div>
-    <p>{T("与渠务署、土木工程拓展署、港铁等合作，把研究成果部署到真实工地。", "Working with DSD, CEDD, MTR and others to deploy our research on real sites.")}</p></div>
+    <p>{T("与渠务署等机构合作，把研究成果部署到真实工地。", "Working with DSD and others to deploy our research on real sites.")}</p></div>
   <div class="projects">{"".join(card(p) for p in PROJECTS)}</div>
   <div class="lifting">
     <div>
@@ -382,6 +381,7 @@ def team():
            "Professor and Associate Head, Dept. of Civil and Environmental Engineering, HKUST · Director, BIM Lab<br>Council Member, CIC · Chairperson, CIC Task Force on AI · Chairperson, CIC Committee on BIM and Construction Digitalisation")}</p>
       <p>{F(pi, "bio")}</p>
       <p class="small"><a href="mailto:cejcheng@ust.hk">cejcheng@ust.hk</a> · <a href="https://cejcheng.people.ust.hk/" target="_blank" rel="noopener">{T("个人主页","Homepage")} ↗</a> · <a href="https://orcid.org/0000-0002-1722-2617" target="_blank" rel="noopener">ORCID ↗</a></p>
+      <p class="small"><span class="muted">{T("其他研究方向：", "Other research: ")}</span><a href="https://digitaltwin.hkust.edu.hk/" target="_blank" rel="noopener">{T("数字孪生", "Digital Twin")} ↗</a></p>
     </div>
   </div>
   <h3 style="color:var(--blue);font-size:22px">{T("现任成员", "Current members")}</h3>

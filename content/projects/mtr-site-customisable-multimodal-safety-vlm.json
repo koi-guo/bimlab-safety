@@ -7,5 +7,6 @@
   "image": "",
   "note_zh": "香港铁路有限公司合作项目",
   "note_en": "Collaboration with MTR Corporation",
-  "order": 80
+  "order": 80,
+  "hidden": true
 }
